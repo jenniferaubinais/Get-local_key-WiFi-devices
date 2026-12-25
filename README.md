@@ -1,4 +1,5 @@
-
+------------------------------------------------------
+# Get local_key for your WiFi thermometer devices
 ------------------------------------------------------
 A good link : https://github.com/adrianjagielak/homebridge-tuya-plus/blob/main/wiki/Get-Local-Keys-for-Your-Devices.md?utm_source=chatgpt.com
 
