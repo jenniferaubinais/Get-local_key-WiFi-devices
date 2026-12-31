@@ -21,10 +21,10 @@ Some good links :
 ------------------------------------------------------
 ## 3 - Add devices to the Tuya Smart App
 * Add Device
-![Tuya_add_device.png(https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_add_device.png)
+![Tuya_add_device.png](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_add_device.png)
 * Waiting device found
 * Yep, the device is present
-![Tuya_recherche.png(https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_Recherche.png)    ![Tuya_app.png|155](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_app.png)
+![Tuya_recherche.png](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_Recherche.png)    ![Tuya_app.png|155](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_app.png)
 
 ## 4 - Sign up for an IoT Tuya web account
 Go to https://iot.tuya.com and click Sign Up
