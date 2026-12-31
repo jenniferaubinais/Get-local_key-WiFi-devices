@@ -1,26 +1,41 @@
-------------------------------------------------------
+
 # Get local_key for your WiFi thermometer devices
 ------------------------------------------------------
-A good link : https://github.com/adrianjagielak/homebridge-tuya-plus/blob/main/wiki/Get-Local-Keys-for-Your-Devices.md?utm_source=chatgpt.com
-
+Some good links :
+- https://github.com/adrianjagielak/homebridge-tuya-plus/blob/main/wiki/Get-Local-Keys-for-Your-Devices.md
+- https://github.com/F1chter/LynkTuyaLocal
+- https://github.com/sjhorn/tinytuya-python
 ------------------------------------------------------
 ### Communication between a ESP32 and your devices
 ![Schéma Complet](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Complet.png)
 
 ------------------------------------------------------
-## 1 - Install Tuya Smart App
+## 1 - Install Tuya Smart App ![41](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_logo.png)
 [link to iOS App](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.apple.com/fr/app/tuya-smart-life-smart-living/id1034649547&ved=2ahUKEwiar_rRveaYAxWaSKQEHcyON0cQFnoECBAQAQ&usg=AOvVaw3796loeV6ogU3WJqpNKscX)
+![Tuya App|122](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_app.png)
 
 ------------------------------------------------------
-## 1 - Add devices to the Tuya Smart App
-As a prerequisite, add ALL of your devices to the Tuya Smart app
-[link to iOS App](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.apple.com/fr/app/tuya-smart-life-smart-living/id1034649547&ved=2ahUKEwiar_rRveaYAxWaSKQEHcyON0cQFnoECBAQAQ&usg=AOvVaw3796loeV6ogU3WJqpNKscX)
+## 2 - Create your account  ![41](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_logo.png)
+![Create_Account.png|164](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Create_Account.png)
 
-## 2 - Sign up for an IoT account
+------------------------------------------------------
+## 3 - Add devices to the Tuya Smart App
+* Add Device
+![Tuya_add_device.png|192](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_add_device.png)
+* Waiting device found
+* Yep, the device is present
+![Tuya_recherche.png|184](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_Recherche.png)    ![Tuya_app.png|155](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_app.png)
+
+## 4 - Sign up for an IoT Tuya web account
 Go to https://iot.tuya.com and click Sign Up
+![IoT_Tuya.png](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/IoT_Tuya.png)
+![Tuya_Cloud_Project.png](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_Cloud_Project.png)
 
+![Tuya_Create_Cloud_Project-1.png|417](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_Create_Cloud_Project-1.png)
 
+![Tuya_Iot_API.png](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_IoT_API.png)
 
+![Tuya_IoT_Page_0.png](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_IoT_Page_0.png)
 * Fill in your information
 * Make up a company name if you need to
 
