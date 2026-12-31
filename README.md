@@ -15,14 +15,14 @@ Some good links :
 
 ------------------------------------------------------
 ## 2 - Create your account  ![41](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_logo.png)
-<img src="images/Create_account.png" alt="Description" width="190">
+<img src="Images/Create_account.png" alt="Description" width="190">
 ------------------------------------------------------
 ## 3 - Add devices to the Tuya Smart App
 * Add Device
 <img src="images/Tuya_add_device.png" alt="Description" width="190">
 * Waiting device found
 * Yep, the device is present
-<img src="images/Tuya_Recherche.png" alt="Description" width="190">   <img src="images/Tuya_app.png" alt="Description" width="200">
+<img src="Images/Tuya_Recherche.png" alt="Description" width="190">   <img src="images/Tuya_app.png" alt="Description" width="200">
 
 ------------------------------------------------------
 ## 4 - Sign up for an IoT Tuya web account
