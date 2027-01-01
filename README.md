@@ -7,7 +7,7 @@ Some good links :
 - https://github.com/sjhorn/tinytuya-python
 ------------------------------------------------------
 ### Communication between a ESP32 and your devices
-![Schéma Complet](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Complet.png)
+![Schéma Complet](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Devices/Complet.png)
 
 ------------------------------------------------------
 ## 1 - Install Tuya Smart App ![41](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_logo.png)
@@ -15,23 +15,23 @@ Some good links :
 
 ------------------------------------------------------
 ## 2 - Create your account  ![41](https://raw.githubusercontent.com/jenniferaubinais/Get-local_key-WiFi-devices/refs/heads/main/Images/Tuya_logo.png)
-<img src="Images/Create_Account.png" alt="Description" width="190">
+<img src="Images/Tuya_iOS/Create_Account.png" alt="Description" width="190">
 ------------------------------------------------------
 ## 3 - Add devices to the Tuya Smart App
 * Add Device
-<img src="Images/Tuya_add_device.png" alt="Description" width="190">
+<img src="Images/Tuya_iOS/Tuya_add_device.png" alt="Description" width="190">
 * Waiting device found
 * Yep, the device is present
-<img src="Images/Tuya_Recherche.png" alt="Description" width="190">   <img src="images/Tuya_app.png" alt="Description" width="200">
+<img src="Images/Tuya_iOS/Tuya_Recherche.png" alt="Description" width="190">   <img src="images/Tuya_app.png" alt="Description" width="200">
 
 ------------------------------------------------------
 ## 4 - Sign up for an IoT Tuya web account
 Go to https://iot.tuya.com and click Sign Up
-<img src="Images/IoT_Tuya.png" alt="Description" width="200">
+<img src="Images/Tuya_IoT/IoT_Tuya.png" alt="Description" width="200">
 ------------------------------------------------------
 ## 5 - Upgrade to Free Edition
 * Click this link
-<img src="Images/Tuya_Cloud_Upgrade.png" alt="Description" width="200">
+<img src="Images/Tuya_IoT/Tuya_Cloud_Upgrade.png" alt="Description" width="200">
 * On the sidebar click cloud, then projects
 * Click Free Trial under TRIAL EDITION
 
@@ -57,13 +57,13 @@ Go to https://iot.tuya.com and click Sign Up
 ------------------------------------------------------
 ## 5 - Create Cloud Project
 * Select Cloud / Cloud Project / Project Management
-<img src="Images/Tuya_Cloud_Project.png" alt="Description" width="200">
+<img src="Images/Tuya_IoT/Tuya_Cloud_Project.png" alt="Description" width="200">
 
 * Fill in your informations. Choose the good "Data Center"
-<img src="Images/Tuya_Create_Cloud_Project-1.png" alt="Description" width="400">
+<img src="Images/Tuya_IoT/Tuya_Create_Cloud_Project-1.png" alt="Description" width="400">
 
 * The result
-<img src="Images/Tuya_Create_Cloud_Project-2.png" alt="Description" width="600">
+<img src="Images/Tuya_IoT/Tuya_Create_Cloud_Project-2.png" alt="Description" width="600">
 ------------------------------------------------------
 ## 6 - Link devices registered in Tuya app to the IoT site
 * From your project, click the link devices tab, then Link devices by App Account, then Add App Account
